@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biks — Premium Web Design & Development by Vikranta Dutta</title>
+  <meta name="description" content="Biks delivers premium UI/UX design and web development. Founder Vikranta Dutta creates high-converting digital experiences for startups, SaaS, and brands worldwide." />
+  <meta name="keywords" content="UI UX design, web design, web development, premium websites, SaaS design, landing pages, brand identity, Vikranta Dutta, Biks" />
+  <meta name="author" content="Vikranta Dutta" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://biks.design" />
+
+  <meta property="og:title" content="Biks — Premium Web Design & Development" />
+  <meta property="og:description" content="Premium UI/UX design and web development. High-converting digital experiences for ambitious brands." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://biks.design" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Biks — Premium Web Design & Development" />
+  <meta name="twitter:description" content="Premium UI/UX design and web development. High-converting digital experiences for ambitious brands." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vikranta Dutta",
+    "jobTitle": "UI/UX Designer & Developer",
+    "url": "https://biks.design",
+    "knowsAbout": ["UI/UX Design", "Web Development", "SaaS Design", "Brand Identity"],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Biks",
+      "description": "Premium web design and development agency"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <div class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+    <i class="fas fa-sun"></i>
+    <i class="fas fa-moon"></i>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Biks</a>
+      <div class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#insights" class="nav-link">Insights</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="#contact" class="nav-cta">Start Your Project</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-canvas" id="heroCanvas"></div>
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Premium UI/UX Design & Development</div>
+      <h1 class="hero-title">
+        I Build Websites That Look Premium<br />
+        <span class="gradient-text">And Grow Businesses.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Helping brands worldwide create digital experiences that build trust,
+        increase conversions, and outperform big agencies.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" id="startProjectBtn">
+          Start Your Project <i class="fas fa-arrow-right"></i>
+        </button>
+        <a href="#work" class="btn-secondary">
+          View My Work <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-number">2+</span>
+          <span class="hero-stat-label">Years Experience</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-number">10+</span>
+          <span class="hero-stat-label">Projects Delivered</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-number">99%</span>
+          <span class="hero-stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-frame">
+        <img src="assets/vikranta-dutta.jpg" alt="Vikranta Dutta - UI/UX Designer & Developer" class="hero-actual-img" />
+      </div>
+      <div class="float-el float-el-1"><i class="fas fa-cube"></i></div>
+      <div class="float-el float-el-2"><i class="fas fa-bolt"></i></div>
+      <div class="float-el float-el-3"><i class="fas fa-layer-group"></i></div>
+      <div class="float-el float-el-4"><i class="fas fa-pen-fancy"></i></div>
+      <div class="float-el float-el-5"><i class="fas fa-chart-line"></i></div>
+    </div>
+    <a href="#about" class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <section class="logos-section">
+    <div class="container">
+      <p class="logos-label">Trusted by ambitious brands worldwide</p>
+      <div class="logos-track">
+        <div class="logos-slide">
+          <span class="logo-item">Startup X</span>
+          <span class="logo-item">SaaSPro</span>
+          <span class="logo-item">EcomPlus</span>
+          <span class="logo-item">BrandFlow</span>
+          <span class="logo-item">AgencyOne</span>
+          <span class="logo-item">TechVault</span>
+          <span class="logo-item">DesignLab</span>
+          <span class="logo-item">GrowthHQ</span>
+        </div>
+        <div class="logos-slide">
+          <span class="logo-item">Startup X</span>
+          <span class="logo-item">SaaSPro</span>
+          <span class="logo-item">EcomPlus</span>
+          <span class="logo-item">BrandFlow</span>
+          <span class="logo-item">AgencyOne</span>
+          <span class="logo-item">TechVault</span>
+          <span class="logo-item">DesignLab</span>
+          <span class="logo-item">GrowthHQ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About</span>
+        <h2 class="section-title">The Face Behind <span class="gradient-text">Biks</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual" data-reveal="left">
+          <div class="about-image-frame">
+            <img src="assets/vikranta-dutta.jpg" alt="Vikranta Dutta - UI/UX Designer & Developer" class="about-actual-img" />
+          </div>
+          <div class="about-experience-badge">
+            <span class="exp-number">2+</span>
+            <span class="exp-label">Years of Experience</span>
+          </div>
+        </div>
+        <div class="about-content" data-reveal="right">
+          <h3 class="about-name">Vikranta Dutta</h3>
+          <p class="about-role">UI/UX + Web Designer | UI/UX Developer</p>
+          <p class="about-text">
+            A self-driven designer and developer building premium digital experiences
+            using AI-powered workflows, modern design systems, and business-focused UX.
+          </p>
+          <div class="about-mission">
+            <div class="mission-icon"><i class="fas fa-bullseye"></i></div>
+            <div>
+              <strong>Core Mission</strong>
+              <p>Premium designs that look better than big agencies.</p>
+            </div>
+          </div>
+          <div class="about-values">
+            <div class="value-item">
+              <i class="fas fa-brain"></i>
+              <span>AI-Powered Workflows</span>
+            </div>
+            <div class="value-item">
+              <i class="fas fa-palette"></i>
+              <span>Premium Design Systems</span>
+            </div>
+            <div class="value-item">
+              <i class="fas fa-chart-bar"></i>
+              <span>Business-Focused UX</span>
+            </div>
+            <div class="value-item">
+              <i class="fas fa-rocket"></i>
+              <span>Fast Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Services</span>
+        <h2 class="section-title">Premium Design & <span class="gradient-text">Development</span></h2>
+        <p class="section-desc">Every project is crafted with AI-powered workflows and business-focused UX.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-reveal="up">
+          <div class="service-icon">
+            <i class="fas fa-globe"></i>
+          </div>
+          <h3 class="service-title">Website Design</h3>
+          <p class="service-desc">Full website design from concept to pixel-perfect delivery. Modern, conversion-optimized, and built for performance.</p>
+          <ul class="service-features">
+            <li>Custom UI Design</li>
+            <li>Wireframing & Prototyping</li>
+            <li>Responsive Design</li>
+            <li>Design Systems</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-reveal="up">
+          <div class="service-icon">
+            <i class="fas fa-sync-alt"></i>
+          </div>
+          <h3 class="service-title">Website Redesign</h3>
+          <p class="service-desc">Transform outdated websites into premium digital experiences that drive results and elevate your brand.</p>
+          <ul class="service-features">
+            <li>UX Audit</li>
+            <li>Modern UI Refresh</li>
+            <li>Performance Optimization</li>
+            <li>SEO Enhancement</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-reveal="up">
+          <div class="service-icon">
+            <i class="fas fa-file-alt"></i>
+          </div>
+          <h3 class="service-title">Landing Pages</h3>
+          <p class="service-desc">High-converting landing pages designed to capture leads, drive sales, and maximize ROI for your campaigns.</p>
+          <ul class="service-features">
+            <li>Conversion Design</li>
+            <li>A/B Ready Layouts</li>
+            <li>Fast Load Times</li>
+            <li>CTA Optimization</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-reveal="up">
+          <div class="service-icon">
+            <i class="fas fa-chart-pie"></i>
+          </div>
+          <h3 class="service-title">SaaS Dashboard Design</h3>
+          <p class="service-desc">Intuitive, data-rich dashboard interfaces that make complex information clear and actionable for your users.</p>
+          <ul class="service-features">
+            <li>Data Visualization</li>
+            <li>User Flow Design</li>
+            <li>Component Libraries</li>
+            <li>Interaction Design</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-reveal="up">
+          <div class="service-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3 class="service-title">Mobile App Design</h3>
+          <p class="service-desc">Native-feeling mobile app interfaces designed for usability, engagement, and seamless user experiences.</p>
+          <ul class="service-features">
+            <li>iOS & Android Design</li>
+            <li>Prototyping</li>
+            <li>Design System Creation</li>
+            <li>Usability Testing</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Selected <span class="gradient-text">Work</span></h2>
+        <p class="section-desc">Real projects with real results for ambitious brands worldwide.</p>
+      </div>
+      <div class="work-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="saas">SaaS</button>
+        <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+        <button class="filter-btn" data-filter="startup">Startup</button>
+        <button class="filter-btn" data-filter="brand">Brand</button>
+      </div>
+      <div class="work-grid">
+        <div class="work-item" data-category="saas" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">app.analytix.io/dashboard</span>
+              </div>
+              <div class="mockup-body mockup-dashboard">
+                <div class="mside">
+                  <span class="active"></span><span></span><span></span><span></span>
+                </div>
+                <div class="marea">
+                  <div class="mrow">
+                    <div class="mcard"><div class="mtop"></div><div class="mbottom"></div></div>
+                    <div class="mcard"><div class="mtop"></div><div class="mbottom"></div></div>
+                    <div class="mcard"><div class="mtop"></div><div class="mbottom"></div></div>
+                    <div class="mcard"><div class="mtop"></div><div class="mbottom"></div></div>
+                  </div>
+                  <div class="mbar fill"></div>
+                  <div class="mbar fill3"></div>
+                  <div class="mbar fill2"></div>
+                  <div class="mchart">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-chart-bar"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">SaaS</span>
+                <h3>Analytics Dashboard</h3>
+                <p>Real-time analytics platform with intuitive data visualization</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">SaaS</span>
+            <h3>Analytics Dashboard</h3>
+            <p>Real-time analytics platform with intuitive data visualization</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="ecommerce" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">luxe-fashion.com</span>
+              </div>
+              <div class="mockup-body mockup-ecommerce">
+                <div class="mhero lg"><span></span></div>
+                <div class="mgrid">
+                  <div class="mitem"><div class="mthumb"></div><div class="mline"></div><div class="mline2"></div></div>
+                  <div class="mitem"><div class="mthumb"></div><div class="mline"></div><div class="mline2"></div></div>
+                  <div class="mitem"><div class="mthumb"></div><div class="mline"></div><div class="mline2"></div></div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-tshirt"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">E-commerce</span>
+                <h3>Luxury Fashion Store</h3>
+                <p>Premium e-commerce experience for a high-end fashion brand</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">E-commerce</span>
+            <h3>Luxury Fashion Store</h3>
+            <p>Premium e-commerce experience for a high-end fashion brand</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="startup" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">finvest.app</span>
+              </div>
+              <div class="mockup-body mockup-landing mfintech">
+                <div class="mhero-lg"><span></span><span></span><div class="mcircle"></div></div>
+                <div class="mcards">
+                  <div class="mcard-lg"><div class="mline w3"></div><div class="mline w2"></div><div class="mblock"></div></div>
+                  <div class="mcard-lg"><div class="mline w3"></div><div class="mline w2"></div><div class="mblock"></div></div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-chart-pie"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">Startup</span>
+                <h3>FinTech App Landing</h3>
+                <p>High-converting landing page for a disruptive fintech startup</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">Startup</span>
+            <h3>FinTech App Landing</h3>
+            <p>High-converting landing page for a disruptive fintech startup</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="brand" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">studio-creative.com</span>
+              </div>
+              <div class="mockup-body mockup-brand">
+                <div class="mhero-brand"><span></span><span class="mhighlight"></span><span></span></div>
+                <div class="mshowcase">
+                  <div class="mshow-item"><div class="micon-big"><i class="fas fa-image"></i></div></div>
+                  <div class="mshow-item"><div class="micon-big"><i class="fas fa-image"></i></div></div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-palette"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">Brand</span>
+                <h3>Creative Agency Site</h3>
+                <p>Full brand website for a global creative agency</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">Brand</span>
+            <h3>Creative Agency Site</h3>
+            <p>Full brand website for a global creative agency</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="saas" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">taskflow.io</span>
+              </div>
+              <div class="mockup-body mockup-kanban">
+                <div class="mkanban-header"><span></span><span></span><span></span></div>
+                <div class="mkanban-body">
+                  <div class="mcol">
+                    <div class="mtag"></div>
+                    <div class="mcard"></div>
+                    <div class="mcard h2"></div>
+                    <div class="mcard w2"></div>
+                  </div>
+                  <div class="mcol">
+                    <div class="mtag"></div>
+                    <div class="mcard"></div>
+                    <div class="mcard h2"></div>
+                    <div class="mcard"></div>
+                  </div>
+                  <div class="mcol">
+                    <div class="mtag"></div>
+                    <div class="mcard"></div>
+                    <div class="mcard w2"></div>
+                  </div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-tasks"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">SaaS</span>
+                <h3>Project Management Tool</h3>
+                <p>Collaborative workspace with kanban boards and team features</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">SaaS</span>
+            <h3>Project Management Tool</h3>
+            <p>Collaborative workspace with kanban boards and team features</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="startup" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">healthcare.plus</span>
+              </div>
+              <div class="mockup-body mockup-health">
+                <div class="mhealth-header">
+                  <div class="mstat"><span></span><div class="mval"></div></div>
+                  <div class="mstat"><span></span><div class="mval"></div></div>
+                  <div class="mstat"><span></span><div class="mval"></div></div>
+                </div>
+                <div class="mhealth-main">
+                  <div class="mhcard"><div class="mhline"></div><div class="mhline w2"></div><div class="mhbar"></div></div>
+                  <div class="mhcard"><div class="mhline"></div><div class="mhline w2"></div><div class="mhbar"></div></div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-heartbeat"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">Startup</span>
+                <h3>HealthTech Platform</h3>
+                <p>Patient-centric healthcare platform with modern UI</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">Startup</span>
+            <h3>HealthTech Platform</h3>
+            <p>Patient-centric healthcare platform with modern UI</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="ecommerce" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">naturesbasket.shop</span>
+              </div>
+              <div class="mockup-body mockup-ecommerce">
+                <div class="mhero"><span></span></div>
+                <div class="mgrid">
+                  <div class="mitem"><div class="mthumb"></div><div class="mline"></div><div class="mline2"></div></div>
+                  <div class="mitem"><div class="mthumb"></div><div class="mline"></div><div class="mline2"></div></div>
+                  <div class="mitem"><div class="mthumb"></div><div class="mline"></div><div class="mline2"></div></div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-leaf"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">E-commerce</span>
+                <h3>Organic Goods Store</h3>
+                <p>Clean, trustworthy e-commerce for a natural products brand</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">E-commerce</span>
+            <h3>Organic Goods Store</h3>
+            <p>Clean, trustworthy e-commerce for a natural products brand</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="brand" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">alexmorgan.com</span>
+              </div>
+              <div class="mockup-body mockup-brand" style="background:linear-gradient(135deg,#1e1e2f,#2b1b3d)">
+                <div class="mhero-brand"><span></span><span></span><span></span></div>
+                <div class="mshowcase">
+                  <div class="mshow-item" style="grid-column:1/-1;height:60%;border-radius:6px;background:rgba(255,255,255,0.04);display:flex;align-items:center;justify-content:center">
+                    <div style="width:60%;display:flex;flex-direction:column;gap:4px;align-items:center">
+                      <div style="height:10px;width:80%;border-radius:4px;background:rgba(255,255,255,0.06)"></div>
+                      <div style="height:6px;width:50%;border-radius:3px;background:rgba(255,255,255,0.04)"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-user-astronaut"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">Brand</span>
+                <h3>Personal Brand Hub</h3>
+                <p>Premium personal brand website for a thought leader</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">Brand</span>
+            <h3>Personal Brand Hub</h3>
+            <p>Premium personal brand website for a thought leader</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="saas" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">crmpro.io</span>
+              </div>
+              <div class="mockup-body mockup-dashboard" style="background:linear-gradient(135deg,#0f1a3a,#1a2755)">
+                <div class="mside">
+                  <span class="active"></span><span></span><span></span>
+                </div>
+                <div class="marea">
+                  <div class="mrow">
+                    <div class="mcard"><div class="mtop"></div><div class="mbottom" style="width:60%;background:linear-gradient(90deg,#00e676,rgba(0,230,118,0.3))"></div></div>
+                    <div class="mcard"><div class="mtop"></div><div class="mbottom" style="width:40%;background:linear-gradient(90deg,#448aff,rgba(68,138,255,0.3))"></div></div>
+                    <div class="mcard"><div class="mtop"></div><div class="mbottom" style="width:75%;background:linear-gradient(90deg,#ff6d00,rgba(255,109,0,0.3))"></div></div>
+                  </div>
+                  <div style="display:flex;gap:6px;margin-top:4px">
+                    <div style="flex:1;height:20px;border-radius:4px;background:rgba(255,255,255,0.04);display:flex;padding:4px 8px;gap:4px;align-items:center">
+                      <div style="width:20px;height:12px;border-radius:3px;background:rgba(255,255,255,0.06)"></div>
+                      <div style="height:6px;flex:1;border-radius:3px;background:rgba(255,255,255,0.08)"></div>
+                    </div>
+                    <div style="flex:1;height:20px;border-radius:4px;background:rgba(255,255,255,0.04);display:flex;padding:4px 8px;gap:4px;align-items:center">
+                      <div style="width:20px;height:12px;border-radius:3px;background:rgba(255,255,255,0.06)"></div>
+                      <div style="height:6px;flex:1;border-radius:3px;background:rgba(255,255,255,0.08)"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-address-book"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">SaaS</span>
+                <h3>CRM Platform Design</h3>
+                <p>Customer relationship management interface with smart workflows</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">SaaS</span>
+            <h3>CRM Platform Design</h3>
+            <p>Customer relationship management interface with smart workflows</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="ecommerce" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">techhub.store</span>
+              </div>
+              <div class="mockup-body mockup-ecommerce" style="background:linear-gradient(135deg,#0a0a1a,#1a1a3e)">
+                <div class="mhero lg"><span></span></div>
+                <div class="mgrid" style="grid-template-columns:repeat(3,1fr)">
+                  <div class="mitem"><div class="mthumb" style="background:rgba(0,150,255,0.08)"></div><div class="mline"></div><div class="mline2"></div></div>
+                  <div class="mitem"><div class="mthumb" style="background:rgba(0,150,255,0.08)"></div><div class="mline"></div><div class="mline2"></div></div>
+                  <div class="mitem"><div class="mthumb" style="background:rgba(0,150,255,0.08)"></div><div class="mline"></div><div class="mline2"></div></div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-microchip"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">E-commerce</span>
+                <h3>Electronics Marketplace</h3>
+                <p>Sleek product showcase for a tech retailer</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">E-commerce</span>
+            <h3>Electronics Marketplace</h3>
+            <p>Sleek product showcase for a tech retailer</p>
+          </div>
+        </div>
+        <div class="work-item" data-category="startup" data-reveal="up">
+          <div class="work-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-top">
+                <span></span><span></span><span></span>
+                <span class="mockup-url">learnwise.io</span>
+              </div>
+              <div class="mockup-body mockup-landing" style="background:linear-gradient(135deg,#1a0f2e,#2d1b4e)">
+                <div class="mhero-lg"><span></span><span></span><div class="mcircle"></div></div>
+                <div class="mcards" style="grid-template-columns:repeat(3,1fr)">
+                  <div class="mcard-lg"><div class="mline w3"></div><div class="mblock" style="height:30px"></div></div>
+                  <div class="mcard-lg"><div class="mline w3"></div><div class="mblock" style="height:30px"></div></div>
+                  <div class="mcard-lg"><div class="mline w3"></div><div class="mblock" style="height:30px"></div></div>
+                </div>
+                <div class="mockup-icon-overlay"><i class="fas fa-graduation-cap"></i></div>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-category">Startup</span>
+                <h3>EdTech Learning Platform</h3>
+                <p>Interactive learning experience with modern design</p>
+                <a href="#contact" class="work-link">View Project <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">Startup</span>
+            <h3>EdTech Learning Platform</h3>
+            <p>Interactive learning experience with modern design</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="insights section" id="insights">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Insights</span>
+        <h2 class="section-title">Design Thinking & <span class="gradient-text">Strategy</span></h2>
+        <p class="section-desc">Thoughts on UI/UX design, web development, and building digital experiences that matter.</p>
+      </div>
+      <div class="insights-grid">
+        <article class="insight-card" data-reveal="up">
+          <div class="insight-image">
+            <div class="insight-img-placeholder">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <span class="insight-date">May 15, 2026</span>
+            <h3>The Future of UI Design: AI-Assisted Workflows</h3>
+            <p>How AI is transforming the way designers create interfaces and why human creativity remains irreplaceable.</p>
+            <div class="insight-tags">
+              <span>Design</span>
+              <span>AI</span>
+              <span>Trends</span>
+            </div>
+            <a href="#contact" class="insight-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="insight-card" data-reveal="up">
+          <div class="insight-image">
+            <div class="insight-img-placeholder">
+              <i class="fas fa-rocket"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <span class="insight-date">April 28, 2026</span>
+            <h3>Why Your SaaS Needs a UX-First Approach</h3>
+            <p>Data-driven insights on how investing in user experience directly impacts retention and revenue growth.</p>
+            <div class="insight-tags">
+              <span>SaaS</span>
+              <span>UX</span>
+              <span>Growth</span>
+            </div>
+            <a href="#contact" class="insight-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="insight-card" data-reveal="up">
+          <div class="insight-image">
+            <div class="insight-img-placeholder">
+              <i class="fas fa-chart-line"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <span class="insight-date">March 12, 2026</span>
+            <h3>Conversion-Driven Design: A Framework</h3>
+            <p>A systematic approach to designing websites that don't just look good but actively drive business results.</p>
+            <div class="insight-tags">
+              <span>Conversion</span>
+              <span>Design</span>
+              <span>Framework</span>
+            </div>
+            <a href="#contact" class="insight-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="insight-card" data-reveal="up">
+          <div class="insight-image">
+            <div class="insight-img-placeholder">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <span class="insight-date">February 5, 2026</span>
+            <h3>Mobile-First vs. Desktop-First: What Works in 2026</h3>
+            <p>An honest comparison of design approaches and which one delivers better results for different business types.</p>
+            <div class="insight-tags">
+              <span>Mobile</span>
+              <span>Responsive</span>
+              <span>Strategy</span>
+            </div>
+            <a href="#contact" class="insight-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="insight-card" data-reveal="up">
+          <div class="insight-image">
+            <div class="insight-img-placeholder">
+              <i class="fas fa-palette"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <span class="insight-date">January 18, 2026</span>
+            <h3>Design Systems: The Foundation of Scalable UI</h3>
+            <p>How building a robust design system saves time, ensures consistency, and enables rapid product iteration.</p>
+            <div class="insight-tags">
+              <span>Design Systems</span>
+              <span>Scalability</span>
+              <span>UI</span>
+            </div>
+            <a href="#contact" class="insight-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="insight-card" data-reveal="up">
+          <div class="insight-image">
+            <div class="insight-img-placeholder">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+          </div>
+          <div class="insight-content">
+            <span class="insight-date">December 22, 2025</span>
+            <h3>From Freelancer to Agency: Scaling Design Operations</h3>
+            <p>Practical lessons on transitioning from solo designer to running a design operation that delivers at scale.</p>
+            <div class="insight-tags">
+              <span>Business</span>
+              <span>Scaling</span>
+              <span>Career</span>
+            </div>
+            <a href="#contact" class="insight-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Start Your <span class="gradient-text">Project</span></h2>
+        <p class="section-desc">Ready to build something premium? Let's talk about your project.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal="left">
+          <h3>Let's Create Together</h3>
+          <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+          <div class="contact-methods">
+            <a href="mailto:duttabikranta706@gmail.com" class="contact-method">
+              <div class="method-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="method-label">Email</span>
+                <span class="method-value">duttabikranta706@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://wa.me/9330284675" target="_blank" rel="noopener" class="contact-method">
+              <div class="method-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <span class="method-label">WhatsApp</span>
+                <span class="method-value">Chat directly</span>
+              </div>
+            </a>
+          </div>
+          <div class="contact-availability">
+            <div class="availability-dot"></div>
+            <span>Available for new projects</span>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-reveal="right">
+          <form class="contact-form" id="contactForm" action="#" method="POST">
+            <div class="form-step active" data-step="1">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required placeholder="John Doe" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="john@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="company">Company / Brand</label>
+                <input type="text" id="company" name="company" placeholder="Your Company" />
+              </div>
+              <button type="button" class="btn-primary form-next" data-next="2">
+                Next Step <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+            <div class="form-step" data-step="2">
+              <div class="form-group">
+                <label for="projectType">Project Type *</label>
+                <select id="projectType" name="projectType" required>
+                  <option value="">Select project type</option>
+                  <option value="website-design">Website Design</option>
+                  <option value="website-redesign">Website Redesign</option>
+                  <option value="landing-page">Landing Page</option>
+                  <option value="saas-dashboard">SaaS Dashboard Design</option>
+                  <option value="mobile-app">Mobile App Design</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="budget">Budget Range *</label>
+                  <select id="budget" name="budget" required>
+                    <option value="">Select budget</option>
+                    <option value="1k-3k">$1,000 - $3,000</option>
+                    <option value="3k-5k">$3,000 - $5,000</option>
+                    <option value="5k-10k">$5,000 - $10,000</option>
+                    <option value="10k+">$10,000+</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="timeline">Timeline</label>
+                  <select id="timeline" name="timeline">
+                    <option value="">Select timeline</option>
+                    <option value="1-2weeks">1-2 Weeks</option>
+                    <option value="3-4weeks">3-4 Weeks</option>
+                    <option value="1-2months">1-2 Months</option>
+                    <option value="flexible">Flexible</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Project Details *</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Tell me about your project, goals, and any specific requirements..."></textarea>
+              </div>
+              <div class="form-btns">
+                <button type="button" class="btn-secondary form-prev" data-prev="1">
+                  <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <button type="submit" class="btn-primary">
+                  Send Inquiry <i class="fas fa-paper-plane"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon"><i class="fas fa-check"></i></div>
+            <h3>Inquiry Sent Successfully!</h3>
+            <p>Thank you for reaching out. I'll review your project details and get back to you within 24 hours.</p>
+            <button class="btn-secondary" id="resetForm" style="margin-top:24px">Send Another Inquiry</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">Biks</a>
+          <p>Premium web design & development for ambitious brands worldwide.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#insights">Insights</a>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <a href="#services">Website Design</a>
+            <a href="#services">Website Redesign</a>
+            <a href="#services">Landing Pages</a>
+            <a href="#services">SaaS Dashboard Design</a>
+            <a href="#services">Mobile App Design</a>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <a href="mailto:duttabikranta706@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/vikrant-dutta-5758b040a/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://wa.me/9330284675" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Biks. All rights reserved. Designed & Built by Vikranta Dutta.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-container">
+      <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <h2>Start Your Project</h2>
+        <p>Choose how you'd like to get in touch</p>
+      </div>
+      <div class="modal-options">
+        <a href="https://wa.me/9330284675" target="_blank" rel="noopener" class="modal-option whatsapp">
+          <div class="modal-option-icon"><i class="fab fa-whatsapp"></i></div>
+          <div class="modal-option-text">
+            <h3>WhatsApp</h3>
+            <p>Quick chat, fast replies</p>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="mailto:duttabikranta706@gmail.com" class="modal-option email">
+          <div class="modal-option-icon"><i class="fas fa-envelope"></i></div>
+          <div class="modal-option-text">
+            <h3>Email</h3>
+            <p>Send a detailed inquiry</p>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <button class="modal-option form-option" id="modalFormOption">
+          <div class="modal-option-icon"><i class="fas fa-file-alt"></i></div>
+          <div class="modal-option-text">
+            <h3>Project Inquiry Form</h3>
+            <p>Smart multi-step form</p>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
